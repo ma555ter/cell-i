@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Loginov
+    given-names: Sergey
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+title: "cell_!i: Branchless Möbius Cell FSM for the M504 Macrocycle"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/ma555ter/cell-i"

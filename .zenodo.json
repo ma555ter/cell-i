@@ -1,0 +1,15 @@
+{
+  "title": "cell_!i: Branchless Möbius Cell FSM for the M504 Macrocycle",
+  "upload_type": "software",
+  "description": "NASM x86-64 implementation of a branchless finite-state machine modeling the M504 macrocycle (504 = 3 x 168 = 21 x 24). Includes magic-number division, BMI2 mulx hybrid path, pure mul fallback, and GNU ELF IFUNC dispatch.",
+  "creators": [
+    {
+      "name": "Loginov, Sergey",
+      "orcid": "0009-0004-1837-2053"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["Möbius strip", "finite state machine", "branchless", "magic number division", "BMI2", "IFUNC", "M504"],
+  "access_right": "open",
+  "language": "eng"
+}
